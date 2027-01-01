@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store
+private/
+out/
+chat.*
+notes.json
+!references/notes.json
+report.*
+*.zip
+*.docx
+*.mp4
+*.wav
+*.mp3
